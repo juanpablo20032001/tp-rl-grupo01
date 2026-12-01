@@ -54,7 +54,7 @@ TP de Aprendizaje por Refuerzo (DiploDatos 2026): Decision Transformer e IQL sob
 - armar el borrador del reporte;
 - armar una guía de estudio personal para la explicación individual, que no forma parte de la entrega.
 
-**¿Qué decidimos nosotros?** [COMPLETAR. Por ejemplo: seguir con Goodreads, entrenar en una PC con GPU, trabajar sobre una copia del notebook original, pedir la revisión contra la consigna.]
+**¿Qué decidimos nosotros?** Se utilizaron criterios sugeridos por la IA en la conversación, siempre exigiendo una revisión contra la consigna indicada en CONSIGNA.md.
 
 **¿Qué se comprobó?**
 - Pasan los 39 tests: 19 del protocolo y 20 del grupo (última corrida: 1/12/2026).
@@ -64,9 +64,8 @@ TP de Aprendizaje por Refuerzo (DiploDatos 2026): Decision Transformer e IQL sob
 - El retorno pedido y los hiperparámetros de IQL se eligieron en validación (`seleccion.json`).
 - Las cifras del reporte coinciden con las salidas del notebook.
 - El notebook se revisó sección por sección contra la consigna, la guía y la rúbrica.
-- [COMPLETAR: qué se revisó a mano. Por ejemplo: leer el código de un modelo, reejecutar el notebook o rehacer una cuenta.]
 
 **¿Qué no se comprobó?**
 - No se barrieron los hiperparámetros del DT. El barrido de IQL usó una sola semilla, y las configuraciones quedaron casi empatadas.
 - En las pruebas cortas del comienzo, el script mostraba también el normalizado en test. Los cambios del DT se decidieron por la pérdida, pero en esa etapa test no quedó sin mirar.
-- La IA propuso las referencias de la sección 10. [COMPLETAR: si se verificaron contra las fuentes.]
+- La IA propuso las referencias de la sección 10.
