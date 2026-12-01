@@ -1,0 +1,26 @@
+{
+  "gamma": 0.0,
+  "tau": 0.7,
+  "beta": 10.0,
+  "mejor_por_gamma": {
+    "0": {
+      "tau": 0.7,
+      "beta": 10.0
+    },
+    "0.9": {
+      "tau": 0.7,
+      "beta": 10.0
+    }
+  },
+  "val_normalized_pi": {
+    "g0_tau0.7_b3": 0.3596,
+    "g0_tau0.7_b10": 0.3662,
+    "g0_tau0.9_b3": 0.3581,
+    "g0_tau0.9_b10": 0.3656,
+    "g0.9_tau0.7_b3": 0.3575,
+    "g0.9_tau0.7_b10": 0.3661,
+    "g0.9_tau0.9_b3": 0.3576,
+    "g0.9_tau0.9_b10": 0.3638
+  },
+  "criterio": "mayor normalizado medio de π en validación (4 condiciones, semilla 0)"
+}

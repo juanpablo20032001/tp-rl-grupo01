@@ -23,7 +23,7 @@ from pathlib import Path
 
 DATA_ROOT = Path(__file__).resolve().parent / 'data'
 
-DATASET = 'netflix'    # Opciones: 'netflix' o 'goodreads'
+DATASET = 'goodreads'    # Opciones: 'netflix' o 'goodreads'
 
 # ============================================
 # Configuración automática (NO MODIFICAR)

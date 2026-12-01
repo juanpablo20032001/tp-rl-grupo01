@@ -1,0 +1,30 @@
+{
+  "config": {
+    "logs": "random",
+    "seed": 1,
+    "gamma": 0.9,
+    "tau": 0.7,
+    "beta": 10.0,
+    "d_model": 128,
+    "lr": 0.0003,
+    "batch_size": 256,
+    "epochs": 20,
+    "polyak": 0.005,
+    "max_weight": 100.0,
+    "grad_clip": 1.0,
+    "hide_group_frac": 0.3,
+    "monitor_every": 4
+  },
+  "tag": "g0.9_tau0.7_b10",
+  "n_params": 904201,
+  "train_episodes": 73684,
+  "train_seconds": 89.040447473526,
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  }
+}

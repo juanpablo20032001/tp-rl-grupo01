@@ -1,0 +1,15 @@
+{
+  "target": 99.0,
+  "val_normalized": {
+    "43.0": -0.211,
+    "65.0": -0.1854,
+    "74.0": -0.0234,
+    "81.0": 0.1349,
+    "88.0": 0.2564,
+    "94.0": 0.313,
+    "99.0": 0.3175,
+    "109.0": 0.3155,
+    "129.0": 0.3149
+  },
+  "criterio": "mayor normalizado medio en validación (4 condiciones, 3 semillas de entrenamiento)"
+}

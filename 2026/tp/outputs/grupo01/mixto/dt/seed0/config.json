@@ -1,0 +1,33 @@
+{
+  "config": {
+    "logs": "mixto",
+    "seed": 0,
+    "d_model": 128,
+    "n_layers": 3,
+    "n_heads": 4,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 256,
+    "epochs": 15,
+    "grad_clip": 1.0,
+    "hide_group_frac": 0.3,
+    "monitor_every": 4,
+    "monitor_target": 89.0
+  },
+  "best_epoch": 13,
+  "best_val_ce": 5.918014620615873,
+  "uniform_ce": 6.1365688251492285,
+  "n_params": 660952,
+  "train_episodes": 73684,
+  "val_episodes": 8354,
+  "train_seconds": 124.179274559021,
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  }
+}
